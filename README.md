@@ -1,1 +1,1 @@
-# r-learn
+# Repository destinated to learn R basics, such that regression, statistical modeling and plots
